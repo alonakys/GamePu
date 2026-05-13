@@ -1,0 +1,37 @@
+"""Параметри гри та візуальні константи (окремий модуль конфігурації)."""
+
+WIDTH, HEIGHT = 800, 600
+FPS = 60
+GAME_DURATION_SECONDS = 60
+
+BACKGROUND_COLOR = (30, 30, 40)
+TEXT_COLOR = (240, 240, 240)
+ITEM_COLORS = [
+    (255, 99, 71),
+    (135, 206, 235),
+    (144, 238, 144),
+    (238, 130, 238),
+    (255, 215, 0),
+]
+
+WOLF_COLOR = (180, 180, 200)
+BACKPACK_COLOR = (120, 80, 40)
+BACKPACK_BORDER_COLOR = (220, 200, 160)
+
+ITEM_SIZE = 32
+FALL_SPEED_MIN = 120
+FALL_SPEED_MAX = 220
+HORIZONTAL_SPEED_MIN = -100
+HORIZONTAL_SPEED_MAX = 100
+ITEM_SHAPES = ["circle", "square", "star", "triangle"]
+SPAWN_INTERVAL_MIN = 0.5
+SPAWN_INTERVAL_MAX = 1.2
+
+BACKPACK_WIDTH  = 210   # було 160
+BACKPACK_HEIGHT = 140   # було  95
+WOLF_WIDTH  = 80
+WOLF_HEIGHT = 40
+MOVE_SPEED  = 260
+
+HIGHSCORES_FILE = "highscores.json"
+MAX_HIGHSCORES  = 5

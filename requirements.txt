@@ -1,0 +1,3 @@
+# Runtime dependency for the game.
+# pygame-ce provides the same import name used in the code: import pygame
+pygame-ce>=2.5.0
